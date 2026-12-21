@@ -346,3 +346,5 @@ Code: [MIT](LICENSE). The training backend adapts [SpecForge](https://github.com
 ## Acknowledgments
 
 We build on [SpecForge](https://github.com/sgl-project/SpecForge), [DFlash](https://github.com/z-lab/dflash), [Qwen3-VL](https://github.com/QwenLM/Qwen3-VL) and [vLLM](https://github.com/vllm-project/vllm), and on the [ALLaVA](https://huggingface.co/datasets/FreedomIntelligence/ALLaVA-4V), [ShareGPT4V](https://huggingface.co/datasets/Lin-Chen/ShareGPT4V), [COCO](https://cocodataset.org), [TextVQA](https://textvqa.org) and [DocVQA](https://www.docvqa.org) datasets. The training backend is the one released with [ALR-IRA](https://github.com/js-lee-AI/ALR-IRA).
+
+This work was supported by Institute of Information & communications Technology Planning & Evaluation (IITP, AI Computing Support Project for R&D) grant funded by the Korea government (MSIT) (High-Performance Research AI Computing Infrastructure Support at the 2 PFLOPS Scale).
